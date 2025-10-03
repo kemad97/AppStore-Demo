@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E191B6C02E9015D90004C8B9 /* Nuke in Frameworks */ = {isa = PBXBuildFile; productRef = E191B6BF2E9015D90004C8B9 /* Nuke */; };
+		E191B6C22E9015D90004C8B9 /* NukeExtensions in Frameworks */ = {isa = PBXBuildFile; productRef = E191B6C12E9015D90004C8B9 /* NukeExtensions */; };
+		E191B6C42E9015D90004C8B9 /* NukeUI in Frameworks */ = {isa = PBXBuildFile; productRef = E191B6C32E9015D90004C8B9 /* NukeUI */; };
+		E191B6C62E9015D90004C8B9 /* NukeVideo in Frameworks */ = {isa = PBXBuildFile; productRef = E191B6C52E9015D90004C8B9 /* NukeVideo */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E119ED562E8ED84D00516986 /* AppStore Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AppStore Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E191B6C42E9015D90004C8B9 /* NukeUI in Frameworks */,
+				E191B6C02E9015D90004C8B9 /* Nuke in Frameworks */,
+				E191B6C22E9015D90004C8B9 /* NukeExtensions in Frameworks */,
+				E191B6C62E9015D90004C8B9 /* NukeVideo in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +89,10 @@
 			);
 			name = "AppStore Demo";
 			packageProductDependencies = (
+				E191B6BF2E9015D90004C8B9 /* Nuke */,
+				E191B6C12E9015D90004C8B9 /* NukeExtensions */,
+				E191B6C32E9015D90004C8B9 /* NukeUI */,
+				E191B6C52E9015D90004C8B9 /* NukeVideo */,
 			);
 			productName = "AppStore Demo";
 			productReference = E119ED562E8ED84D00516986 /* AppStore Demo.app */;
@@ -107,6 +122,9 @@
 			);
 			mainGroup = E119ED4D2E8ED84D00516986;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E119ED572E8ED84D00516986 /* Products */;
 			projectDirPath = "";
@@ -331,6 +349,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kean/Nuke.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E191B6BF2E9015D90004C8B9 /* Nuke */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = Nuke;
+		};
+		E191B6C12E9015D90004C8B9 /* NukeExtensions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = NukeExtensions;
+		};
+		E191B6C32E9015D90004C8B9 /* NukeUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = NukeUI;
+		};
+		E191B6C52E9015D90004C8B9 /* NukeVideo */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E191B6BE2E9015D90004C8B9 /* XCRemoteSwiftPackageReference "Nuke" */;
+			productName = NukeVideo;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E119ED4E2E8ED84D00516986 /* Project object */;
 }
