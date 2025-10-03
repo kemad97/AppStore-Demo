@@ -10,8 +10,7 @@ import NukeUI
 import Nuke
 
 class FeaturedAppsCell: UICollectionViewCell {
-    static let iddentifier = "FeaturedAppsCell"
-    
+    static let identifier = "FeaturedAppsCell"
     
     private lazy var titleLabel : UILabel = {
         let label = UILabel()
@@ -85,7 +84,7 @@ class FeaturedAppsCell: UICollectionViewCell {
         ])
     }
     
-    private func bindCell(_ item : FeaturedApp){
+     func bindCell(_ item : FeaturedApp){
         titleLabel.text = item.title
         appnameLabel.text = item.appName
         appIconImgView.url = item.iconURL
